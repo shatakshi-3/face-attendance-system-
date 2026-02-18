@@ -1,0 +1,31 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files (too large for GitHub)
+models/*.dat
+models/*.bz2
+
+# Encodings (auto-generated)
+encodings/encodings.pkl
+
+# Attendance data (private)
+attendance/*.csv
+attendance/*.db
+
+# Logs
+logs/*.log
+
+# VS Code settings
+.vscode/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,35 @@
+# ─────────────────────────────────────────────
+# Face Recognition Attendance System
+# requirements.txt
+# ─────────────────────────────────────────────
+
+# Core computer vision
+opencv-python==4.9.0.80          # Real-time video capture & image processing
+opencv-contrib-python==4.9.0.80  # Extra OpenCV modules
+
+# Face recognition stack
+dlib==19.24.2                    # C++ ML library — face detection + 128-d encoding
+face-recognition==1.3.0          # High-level wrapper around dlib
+face-recognition-models==0.3.0   # Pre-trained dlib model weights
+
+# Scientific computing
+numpy==1.26.4                    # Array operations for encoding math
+scipy==1.12.0                    # Distance calculations (cosine, euclidean)
+Pillow==10.2.0                   # Image I/O and format conversion
+
+# Data storage
+pandas==2.2.1                    # Attendance DataFrame operations
+openpyxl==3.1.2                  # Export attendance to Excel
+
+# Utilities
+imutils==0.5.4                   # Convenience wrappers for OpenCV
+tqdm==4.66.2                     # Progress bars for batch encoding
+colorama==0.4.6                  # Colored terminal output
+python-dotenv==1.0.1             # Load environment variables
+
+# Optional — Flask web dashboard
+Flask==3.0.2
+Flask-CORS==4.0.0
+
+# Optional — Tkinter ships with Python (no pip install needed)
+# tkinter is stdlib — no install required
